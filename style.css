@@ -1,0 +1,56 @@
+/* Ustawienie głównego układu na siatkę (Grid) */
+#main-layout-container {
+    display: grid;
+    /* Definicja obszarów:
+       - 'map-col' i 'target-col' w pierwszym rzędzie
+       - 'scatter-row' zajmuje całą szerokość drugiego rzędu
+    */
+    grid-template-areas:
+        "map-col target-col"
+        "scatter-row scatter-row";
+    /* Dwie równe kolumny */
+    grid-template-columns: 1fr 1fr;
+    gap: 20px; /* Odstępy między elementami */
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Przypisanie sekcji do obszarów siatki */
+#map-section {
+    grid-area: map-col;
+}
+
+#puzzle-target-section {
+    grid-area: target-col;
+}
+
+#scatter-section {
+    grid-area: scatter-row;
+    margin-top: 20px; /* Wizualne oddzielenie od górnej sekcji */
+}
+
+/* Ustawienie rozmiaru mapy i obszaru puzzli */
+#map {
+    /* Ustaw stałą wysokość i szerokość dla mapy */
+    height: 400px;
+    width: 100%;
+}
+
+#puzzle-area {
+    /* Upewnij się, że obszar na puzzle ma ten sam rozmiar co mapa, np. 400x400 */
+    width: 400px;
+    height: 400px;
+    border: 2px dashed #ccc;
+    display: flex; /* Będzie potrzebne do ułożenia 16 mniejszych pól docelowych */
+    flex-wrap: wrap;
+}
+
+#scatter-area {
+    /* Obszar na rozsypane puzzle */
+    display: flex;
+    flex-wrap: wrap;
+    min-height: 200px; /* Minimalna wysokość, by było widać, że to "stół" */
+    border: 1px solid #eee;
+    padding: 10px;
+}

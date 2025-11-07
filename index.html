@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LAB C: Zaawansowane JS - Puzzle z Mapy</title>
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha206-t0E5025a1y1Uq6i3qK7h3O7wWz8Fq6nC0n7Q9W8W6K7g="
+          crossorigin=""/>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Zaawansowane JS w przeglądarce - puzzle (LAB C)</h1>
+</header>
+
+<div id="main-layout-container">
+
+    <section id="map-section">
+        <h2>Mapa</h2>
+        <div id="map"></div>
+        <div id="map-controls">
+            <button id="getLocation">Moja lokalizacja</button>
+            <button id="saveButton">Pobierz mapę</button>
+        </div>
+    </section>
+
+    <section id="puzzle-target-section">
+        <h2>Miejsce do układania</h2>
+        <div id="puzzle-area">
+        </div>
+    </section>
+
+    <section id="scatter-section">
+        <h3>Rozsypane elementy</h3>
+        <div id="scatter-area"></div>
+    </section>
+
+</div>
+
+<canvas id="map-canvas" style="display: none;"></canvas>
+
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin=""></script>
+<script src="https://unpkg.com/leaflet-image/leaflet-image.js"></script> <script src="script.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
